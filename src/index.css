@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Instrument+Serif:italic@0;1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", serif;
+
+  --color-bg-main: #FDFDFD;
+  --color-bg-card: #FFFFFF;
+  --color-accent-sage: #8BA895;
+  --color-accent-beige: #F5F2ED;
+  --color-accent-sand: #FAF8F5;
+  --color-accent-blush: #F9EBEC;
+  --color-text-primary: #121212;
+  --color-text-secondary: #525252;
+  --color-text-muted: #A3A3A3;
+  --color-border-subtle: rgba(0, 0, 0, 0.03);
+}
+
+@layer base {
+  body {
+    @apply bg-bg-main text-text-primary font-sans antialiased tracking-[-0.01em];
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif font-normal;
+  }
+}
+
+/* Modern minimalist scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E5E5E5;
+  border-radius: 20px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4D4D4;
+}
+
+.glass-card {
+  @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-[0_8px_32px_rgba(0,0,0,0.02)];
+}
